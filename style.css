@@ -1,0 +1,234 @@
+body {
+    background-color: lightgreen;
+}
+
+h1 {
+    color: red;
+}
+
+p {
+    color: blue;
+}
+img {
+    width: 100%;
+    max-width: 600px;
+    height: 350px;
+    object-fit: cover;
+    border-radius: 15px;
+    display: block;
+    margin: 20px auto;
+}
+
+/* PENGATURAN UMUM */
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    background-color: #f1f8f3;
+    color: #26382d;
+}
+
+h2 {
+    text-align: center;
+    color: #176b3a;
+    font-size: 32px;
+    margin-bottom: 15px;
+}
+
+.section-desc {
+    text-align: center;
+    color: #555;
+    margin-bottom: 35px;
+    padding: 0 15px;
+}
+
+/* KATALOG */
+.katalog {
+    padding: 60px 30px;
+}
+
+.katalog-container {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 25px;
+}
+
+.katalog-card {
+    background-color: white;
+    width: 300px;
+    border-radius: 15px;
+    overflow: hidden;
+    box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+    text-align: center;
+    padding-bottom: 20px;
+}
+
+.katalog-card img {
+    width: 100%;
+    height: 200px;
+    object-fit: cover;
+}
+
+.katalog-card h3 {
+    color: #176b3a;
+}
+
+.katalog-card p {
+    color: #555;
+    padding: 0 15px;
+}
+
+/* GALERI */
+.galeri {
+    padding: 60px 30px;
+    background-color: #e1f0e5;
+}
+
+.galeri-container {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 20px;
+    max-width: 1000px;
+    margin: auto;
+}
+
+.galeri-container img {
+    width: 100%;
+    height: 280px;
+    object-fit: cover;
+    border-radius: 15px;
+    transition: 0.3s;
+}
+
+.galeri-container img:hover {
+    transform: scale(1.03);
+}
+
+/* FITUR */
+.fitur {
+    padding: 60px 30px;
+}
+
+.fitur-container {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 20px;
+    max-width: 900px;
+    margin: auto;
+}
+
+.fitur-card {
+    background-color: white;
+    padding: 25px;
+    border-radius: 15px;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.08);
+}
+
+.fitur-card h3 {
+    color: #176b3a;
+}
+
+.fitur-card p {
+    color: #555;
+}
+
+/* KONTAK */
+.kontak {
+    padding: 60px 30px;
+    background-color: #e1f0e5;
+}
+
+.kontak-box {
+    background-color: white;
+    max-width: 700px;
+    margin: auto;
+    padding: 30px;
+    border-radius: 15px;
+    box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+}
+
+.kontak-box p {
+    color: #333;
+    line-height: 1.8;
+}
+
+/* FOOTER */
+.footer {
+    background-color: #14532d;
+    color: white;
+    text-align: center;
+    padding: 35px 20px;
+}
+
+.footer h3 {
+    font-size: 25px;
+}
+
+.footer p {
+    color: white;
+}
+
+/* RESPONSIVE HP */
+@media (max-width: 600px) {
+    .galeri-container {
+        grid-template-columns: 1fr;
+    }
+
+    .fitur-container {
+        grid-template-columns: 1fr;
+    }
+
+    .katalog-card {
+        width: 100%;
+    }
+}
+.galeri {
+    padding: 50px 20px;
+    text-align: center;
+    background-color: #f1f8e9;
+}
+
+.galeri h2 {
+    color: #2e7d32;
+    font-size: 32px;
+    margin-bottom: 15px;
+}
+
+.galeri-container {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 20px;
+    max-width: 1000px;
+    margin: 30px auto;
+}
+
+.galeri-container img {
+    width: 100%;
+    height: 280px;
+    object-fit: cover;
+    border-radius: 15px;
+}
+
+@media (max-width: 600px) {
+    .galeri-container {
+        grid-template-columns: 1fr;
+    }
+}
+.btn-detail {
+    display: inline-block;
+    background-color: #16834a;
+    color: white;
+    padding: 10px 20px;
+    text-decoration: none;
+    border-radius: 8px;
+    margin-top: 10px;
+    transition: 0.3s;
+}
+
+.btn-detail:hover {
+    background-color: #0d5c32;
+}
